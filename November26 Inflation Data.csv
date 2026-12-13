@@ -1,75 +1,75 @@
 ﻿,,Weight,"Annual 
 inflation","Monthly 
 inflation"
-category family,All Items,50.3,12.7,0.7
-main category 1,FOOD AND NON-ALCOHOLIC BEVERAGES,16.5,7.1,1.1
-sub category 1.1,Food,15.8,7.2,1.1
-sub item 1.1,Bread and cereals,2.0,5.1,0.9
-sub item 1.1,Meat,4.7,10.2,3.1
-sub item 1.1,Fish and seafood,1.1,8.7,0.9
-sub item 1.1,"Milk, cheese and eggs",2.4,-0.1,2.3
-sub item 1.1,Oils and fats,1.3,7.4,0.4
-sub item 1.1,Fruit,0.9,9.6,-0.8
-sub item 1.1,Vegetables,2.2,10.6,-2.0
-sub item 1.1,"Suger ,jam,honey,chocolate and confectionery",0.8,1.9,0.4
-sub item 1.1,Other Food products,0.3,6.6,0.4
-sub category 1.2,Non-Alcoholic Beverages,0.7,5.3,0.1
-sub item 1.2,"Coffee,tea and cocoa",0.5,3.8,0.3
-sub item 1.2,"Mineral waters,soft drinks,fruit and vegetable juices",0.2,8.6,-0.3
-main category  2,ALCOHOLIC BEVERAGES & TOBACCO ,2.2,7.7,-0.1
-sub item 2,Alcoholic beverages,0.0,20.6,0.0
-sub item 2,Tobacco,2.2,7.7,-0.1
-main category 3,CLOTHING AND FOOTWEAR,2.2,13.7,0.7
-sub category 3.1,Clothing,1.7,14.1,0.7
-sub item 3.1,Clothing materials,0.0,16.4,2.8
-sub item 3.1,Garments,1.5,14.1,0.7
-sub item 3.1,Other clothes and accessories,0.0,14.0,1.3
-sub item 3.1,"Cleaning,repair and hire of clothing",0.1,13.9,0.5
-sub category 3.2,Footwear,0.5,12.1,0.7
-sub item 3.2,Shoes and other Footwear,0.5,12.1,0.7
-sub item 3.2,Repair and hire of Footwear,0.0,11.1,0.1
-main category 4,"HOUSING,WATER,ELECTRICITY,GAS & FUELS",9.8,24.5,0.6
-sub item 4,Actual rentals for housing,1.0,27.4,0.8
-sub item 4,Imputed rentals for housing,5.9,28.4,0.7
-sub item 4,Maintenance and repair of the dwelling,0.3,14.4,1.0
-sub item 4,Water supply and miscellaneous services relating to the dwelling,0.8,3.2,0.3
-sub item 4,"Electricity, gas and other fuels",1.9,22.7,0.2
-main category  5,"FURNISHINGS, HOUSEHOLD'S EQUIPMENT & MAINTENANCE",2.0,17.3,0.6
-sub item 5,"Furniture, furnishings, carpets and other floor coverings",0.1,12.8,0.4
-sub item 5,Household Textiles,0.1,11.0,2.7
-sub item 5,Household appliances,0.2,7.2,0.6
-sub item 5,"Glassware, tableware and household utensils",0.0,13.3,1.5
-sub item 5,Tools and equipment for house and garden,0.1,19.7,1.3
-sub item 5,Goods and services for routine household maintenance,1.4,19.9,0.4
-main category 6,HEALTH,4.3,4.5,0.2
-sub item 6,"Medical products, appliances and equipment",2.7,-0.9,0.0
-sub item 6,Out-patient services,0.8,17.0,0.5
-sub item 6,Hospital services,0.8,15.4,0.7
-main category 7,TRANSPORT,3.4,25.8,1.4
-sub item 7,Purchase of vehicles,0.3,15.7,1.1
-sub item 7,Operation of personal transport equipment,1.0,23.3,4.0
-sub item 7,Transport services,2.1,28.6,0.1
-main category 8,COMMUNICATIONS,1.4,11.3,0.0
-sub item 8,Postal services,0.0,9.9,0.0
-sub item 8,Telephone and telefax services,0.1,12.4,0.2
-sub item 8,Telephone and fax service,1.3,11.2,0.0
-main category 9,RECREATION AND CULTURE,1.1,16.7,0.5
-sub item 9,"Audio,visual,photographic, information processing equipment",0.1,7.7,1.0
-sub item 9,"Other recreational items and equipment, gardens and pets",0.0,14.8,1.2
-sub item 9,Recreational items and equipment,0.1,2.4,0.1
-sub item 9,"Newspapers, books and stationery",0.5,16.0,0.3
-sub item 9,Package holidays,0.5,20.9,0.9
-main category 10,EDUCATION,2.8,18.7,0.0
-sub item 10,Pre- primary and primary education,1.3,20.2,0.0
-sub item 10,Secondary education,0.7,12.0,0.0
-sub item 10,Post-Secondary Non- Tertiary education,0.0,422.4,0.0
-sub item 10,Tertiary education,0.7,17.0,0.0
-sub item 10,Unspecified level of education,0.0,8.7,0.0
-main category 11,RESTAURANTS AND HOTELS,2.5,11.7,0.4
-sub item 11,Catering services,2.5,11.6,0.4
-sub item 11,Accommodation services,0.1,18.3,-0.2
-main category 12,MISCELLANEOUS GOODS AND SERVICES,2.2,12.3,0.8
-sub item 12,Personal care,1.4,15.6,1.1
-sub item 12,Personal effects,0.2,11.0,0.2
-sub item 12,Insurance,0.4,0.0,0.0
-sub item 12,Other services,0.3,2.9,0.2
+category family,All Items,50.34495267,14.26233976,1.702656592
+main category 1,FOOD AND NON-ALCOHOLIC BEVERAGES,16.47790816,12.60794053,2.379505323
+sub category 1.1,Food,15.75726681,12.85568857,2.377621366
+sub item 1.1,Bread and cereals,1.987550165,7.699733466,2.62469017
+sub item 1.1,Meat,4.658914195,13.74641322,1.825770132
+sub item 1.1,Fish and seafood,1.144914296,10.59527176,0.907008739
+sub item 1.1,"Milk, cheese and eggs",2.39215269,5.302619039,4.008756537
+sub item 1.1,Oils and fats,1.315486833,11.81355366,4.34220243
+sub item 1.1,Fruit,0.93587203,3.334559187,-7.316874481
+sub item 1.1,Vegetables,2.236677201,38.76889138,6.737652126
+sub item 1.1,"Suger ,jam,honey,chocolate and confectionery",0.787349671,3.891048051,2.106464613
+sub item 1.1,Other Food products,0.298349727,8.489257344,1.826033765
+sub category 1.2,Non-Alcoholic Beverages,0.720641348,7.205320389,2.422773029
+sub item 1.2,"Coffee,tea and cocoa",0.507265291,5.974806157,2.677780522
+sub item 1.2,"Mineral waters,soft drinks,fruit and vegetable juices",0.213376057,10.00437522,1.868360261
+main category  2,ALCOHOLIC BEVERAGES & TOBACCO ,2.219210977,10.01852026,2.777919958
+sub item 2,Alcoholic beverages,0.000928198,21.1698155,0.911712346
+sub item 2,Tobacco,2.218282779,10.01524239,2.778535318
+main category 3,CLOTHING AND FOOTWEAR,2.20413392,14.5041242,2.253382502
+sub category 3.1,Clothing,1.697065446,14.95918718,2.482184883
+sub item 3.1,Clothing materials,0.022028779,15.5158251,1.497376511
+sub item 3.1,Garments,1.548544122,14.90307985,2.589547443
+sub item 3.1,Other clothes and accessories,0.046245785,14.15233141,1.326048483
+sub item 3.1,"Cleaning,repair and hire of clothing",0.080246761,16.13932276,1.74590127
+sub category 3.2,Footwear,0.507068474,12.70818434,1.342604067
+sub item 3.2,Shoes and other Footwear,0.499737968,12.74051359,1.367553241
+sub item 3.2,Repair and hire of Footwear,0.007330506,11.18815593,0.16727213
+main category 4,"HOUSING,WATER,ELECTRICITY,GAS & FUELS",9.798224479,23.30724041,0.974837914
+sub item 4,Actual rentals for housing,0.972232668,25.88931641,0.914919176
+sub item 4,Imputed rentals for housing,5.851252879,26.83799258,0.8861778
+sub item 4,Maintenance and repair of the dwelling,0.312184485,14.54034764,1.565047921
+sub item 4,Water supply and miscellaneous services relating to the dwelling,0.79851873,2.584363935,0.060278251
+sub item 4,"Electricity, gas and other fuels",1.864035717,22.06328526,1.337365418
+main category  5,"FURNISHINGS, HOUSEHOLD'S EQUIPMENT & MAINTENANCE",1.976441375,19.97584038,4.067305095
+sub item 5,"Furniture, furnishings, carpets and other floor coverings",0.132176277,13.1571714,1.295737049
+sub item 5,Household Textiles,0.075688359,12.63299952,3.383308644
+sub item 5,Household appliances,0.247764973,7.722145338,0.571959115
+sub item 5,"Glassware, tableware and household utensils",0.0392499,14.24754871,2.408516224
+sub item 5,Tools and equipment for house and garden,0.070871875,18.62932896,2.822532211
+sub item 5,Goods and services for routine household maintenance,1.410689991,23.39320728,5.018589673
+main category 6,HEALTH,4.32463199,4.630026953,0.742641776
+sub item 6,"Medical products, appliances and equipment",2.737142912,-0.868861676,0.09835775
+sub item 6,Out-patient services,0.835114837,16.76826093,1.127506192
+sub item 6,Hospital services,0.752374241,15.39367625,2.732143952
+main category 7,TRANSPORT,3.35500326,14.75392912,0.148387094
+sub item 7,Purchase of vehicles,0.297341901,11.77604811,1.093691802
+sub item 7,Operation of personal transport equipment,1.002750062,16.18624647,0.203163279
+sub item 7,Transport services,2.054911296,14.36542169,0.001761184
+main category 8,COMMUNICATIONS,1.38676154,11.30597162,0.057708621
+sub item 8,Postal services,0.000605727,9.859153464,0
+sub item 8,Telephone and telefax services,0.063633968,12.79268779,0.793677705
+sub item 8,Telephone and fax service,1.322521845,11.19155561,0
+main category 9,RECREATION AND CULTURE,1.129913589,16.82776717,0.356934885
+sub item 9,"Audio,visual,photographic, information processing equipment",0.064032138,9.155185343,2.191587398
+sub item 9,"Other recreational items and equipment, gardens and pets",0.042167801,15.07638438,1.075207372
+sub item 9,Recreational items and equipment,0.066992069,2.294243261,0.115495594
+sub item 9,"Newspapers, books and stationery",0.460418664,16.29881323,0.491667385
+sub item 9,Package holidays,0.496302917,20.82507715,0
+main category 10,EDUCATION,2.76519576,18.71233011,0
+sub item 10,Pre- primary and primary education,1.300753518,20.1855965,0
+sub item 10,Secondary education,0.738360249,11.98627027,0
+sub item 10,Post-Secondary Non- Tertiary education,0.015250902,422.4363212,0
+sub item 10,Tertiary education,0.673554444,16.95267552,0
+sub item 10,Unspecified level of education,0.037276647,8.708106046,0
+main category 11,RESTAURANTS AND HOTELS,2.506257446,13.11377784,2.447382216
+sub item 11,Catering services,2.453493245,13.04474624,2.477930246
+sub item 11,Accommodation services,0.052764201,17.24345216,0.715655015
+main category 12,MISCELLANEOUS GOODS AND SERVICES,2.201270181,12.6447845,1.830525562
+sub item 12,Personal care,1.352118153,16.29025792,2.656076587
+sub item 12,Personal effects,0.176851188,10.08224054,-0.581114897
+sub item 12,Insurance,0.367020837,0,0
+sub item 12,Other services,0.305280002,2.837528129,0.025757373
